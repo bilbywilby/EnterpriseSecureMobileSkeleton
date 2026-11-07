@@ -1,0 +1,27 @@
+# Build output
+*.apk
+*.aab
+*.ap_
+*.dex
+classes.jar
+build/
+.gradle/
+.kotlin/
+generated/
+
+# Local config
+local.properties
+
+# Keystores / secrets
+keystore/
+*.jks
+*.keystore
+*.p12
+.env
+
+# IDE / OS
+.idea/
+*.iml
+out/
+.DS_Store
+Thumbs.db
