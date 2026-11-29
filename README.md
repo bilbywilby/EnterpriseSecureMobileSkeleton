@@ -1,14 +1,8 @@
 # Enterprise Secure Mobile Skeleton
 
-Zero-trust reference architecture for Android apps in regulated environments
-(finance, healthcare, defense). Modules: `app`, `core:common`, `core:domain`
-(pure Kotlin/JVM), `core:data`, `core:database`, `core:security`.
+A Zero-Trust Reference Architecture designed for Android applications operating in highly regulated environments (Finance, Healthcare, Defense)[span_7](start_span)[span_7](end_span)[span_8](start_span)[span_8](end_span).
 
 ## Getting Started
-1. Install JDK 17 and Android SDK platform 35.
-2. Generate the Gradle wrapper once (it is not generated offline):
-   `gradle wrapper --gradle-version 8.9` and commit `gradlew`, `gradlew.bat`, `gradle/wrapper/`.
-3. Run the architecture tests: `./gradlew :app:testReleaseUnitTest --tests "*ArchitectureTest"`
-4. Assemble a debug build: `./gradlew assembleDebug`
-
-See `SECURITY.md` for what is implemented vs. planned.
+1. Ensure JDK 17 and Android SDK 35 are installed[span_9](start_span)[span_9](end_span).
+2. Run architectural unit tests: `./gradlew :app:testReleaseUnitTest --tests "*ArchitectureTest"`[span_10](start_span)[span_10](end_span)[span_11](start_span)[span_11](end_span)
+3. Assemble Debug build: `./gradlew assembleDebug`

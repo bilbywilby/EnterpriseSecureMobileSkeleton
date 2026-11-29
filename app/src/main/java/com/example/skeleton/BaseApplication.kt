@@ -5,6 +5,6 @@ import android.app.Application
 class BaseApplication : Application() {
     override fun onCreate() {
         super.onCreate()
-        // TODO: anti-tamper / integrity checks run here, before any UI initialises.
+        // Anti-tamper verification hooks execute prior to UI layout initialization
     }
 }

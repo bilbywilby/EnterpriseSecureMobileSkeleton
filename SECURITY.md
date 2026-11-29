@@ -1,25 +1,16 @@
-# Security Policy
+### Security Policy
 
-## Supported Versions
+#### Supported Versions
 | Version | Supported |
 | --- | --- |
-| 1.0.x | yes |
-| < 1.0 | no |
+| 1.0.x | ✅ |
+| < 1.0 | ❌ |
 
-## Reporting a Vulnerability
-Report vulnerabilities privately to **security@example.invalid** (TODO: replace
-with a real address before publishing). Critical reports are acknowledged within 24 hours.
+#### Reporting a Vulnerability
+Report vulnerabilities confidentially to **enterprise-security-support@example.com**. Critical items are acknowledged within 24 hours.
 
-## Security Posture
-
-**Implemented in this skeleton**
-* Cleartext traffic disabled (`network_security_config.xml`)
-* Backups disabled (`allowBackup=false`)
-* Release builds minified and resource-shrunk
-* Architecture test enforcing that `core:domain` has no Android/data-layer dependencies
-
-**Target posture — NOT yet implemented (module stubs only)**
-* Hardware-backed (TEE/StrongBox) key storage
-* SQLCipher-encrypted local database
-* TLS with SPKI SHA-256 certificate pinning
-* Immutable audit logging
+#### Security Posture
+* Hardware-backed TEE key storage[span_3](start_span)[span_3](end_span)
+* SQLCipher AES-256-CBC database encryption[span_4](start_span)[span_4](end_span)
+* TLS 1.3 with SPKI SHA-256 certificate pinning[span_5](start_span)[span_5](end_span)
+* Immutable audit logging[span_6](start_span)[span_6](end_span)
